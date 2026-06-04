@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tankadhar ❤️ Makdiiii</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+.page{height:100vh;display:none;flex-direction:column;justify-content:center;align-items:center;text-align:center;color:white;padding:20px}
+.active{display:flex}
+.p1{background:#f39c12}.p2{background:#ff5fa2}.p3{background:#ff4fa0}.p4{background:#f39c12}
+h1{font-size:34px;margin-bottom:15px}
+p{font-size:20px}
+.btn{margin-top:25px;padding:12px 25px;border:none;border-radius:30px;cursor:pointer;font-size:18px}
+.yes{background:white;color:#ff1493}
+.no{background:#222;color:white;position:absolute}
+img{width:220px;border-radius:15px;margin-top:20px}
+</style>
+</head>
+<body>
+<div class="page p1 active" id="page1">
+<h1>Hey Makdiiii ❤️</h1>
+<p>I have something for you...</p>
+<button class="btn" onclick="nextPage(2)">Open</button>
+</div>
+
+<div class="page p2" id="page2">
+<h1>Dear Makdiiii ❤️</h1>
+<p>You are special to me.</p>
+<button class="btn" onclick="nextPage(3)">Next</button>
+</div>
+
+<div class="page p3" id="page3">
+<h1>Will you be mine? 💍</h1>
+<button class="btn yes" onclick="nextPage(4)">YES ❤️</button>
+<button class="btn no" id="noBtn">NO 😅</button>
+</div>
+
+<div class="page p4" id="page4">
+<h1>Yay! I Love You ❤️</h1>
+<p>Tankadhar ❤️ Makdiiii</p>
+<p>Add your photo by replacing this section with an image.</p>
+</div>
+
+<script>
+function nextPage(n){
+document.querySelectorAll('.page').forEach(x=>x.classList.remove('active'));
+document.getElementById('page'+n).classList.add('active');
+}
+const noBtn=document.getElementById("noBtn");
+noBtn.addEventListener("mouseover",()=>{
+let x=Math.random()*(window.innerWidth-120);
+let y=Math.random()*(window.innerHeight-60);
+noBtn.style.left=x+"px";
+noBtn.style.top=y+"px";
+});
+</script>
+</body>
+</html>
